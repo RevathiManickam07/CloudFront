@@ -89,18 +89,22 @@ Example: Photo storage app
 
 A company builds a photo upload website.
 
-Flow:
+**Flow:**
 
-User uploads photos.
+*User uploads photos.
 
-Photos are stored in S3 bucket.
+*Photos are stored in S3 bucket.
 
 Images are retrieved when users view their gallery.
 
-Example companies:
+**Example companies:**
 
-Netflix stores thumbnails in S3
+*Netflix stores thumbnails in S3
 
-Instagram stores images in object storage systems like S3.
+*Instagram stores images in object storage systems like S3.
+
+# Practical Steps involved in this project
+**Step 1: Create S3 Bucket in Amazon S3
+
 
 
