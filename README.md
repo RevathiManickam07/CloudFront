@@ -5,7 +5,9 @@ It stores cached copies of content at edge locations around the world.
 
 **Why CloudFront is used**
 
-Faster content delivery
-Reduce load on origin server
-Improve user experience globally
+1.Faster content delivery
+
+2.Reduce load on origin server
+
+3.Improve user experience globally
 
