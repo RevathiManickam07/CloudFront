@@ -107,6 +107,9 @@ Images are retrieved when users view their gallery.
 **Step 1: Create S3 Bucket in Amazon S3**
 ![Image Alt](https://github.com/RevathiManickam07/CloudFront/blob/75fd627a8aa037d7365ce78ca9f003861e8f232c/S3%20%20BUCKET%20CREATION.PNG)
 
+**Step 2: Create CloudFront Distribution in Console**
+
+
 
 
 
