@@ -111,6 +111,17 @@ Images are retrieved when users view their gallery.
 ![Image Alt](https://github.com/RevathiManickam07/CloudFront/blob/871a337c63471a9f87206d12da8e71ec47f655a7/Cloudfront%20distribution.PNG)
 
 
+**Step 3: Output of the application**
+![Image Alt](https://github.com/RevathiManickam07/CloudFront/blob/32be26515082772f5be98156cd840d4d65f0fa20/CLOUD%20FRONT%20OUTPUT%20OF%20THE%20APPLICATION.PNG)
+
+
+### Conclusion – Static Website Hosting Using Amazon S3 and CloudFront
+
+The **Static Website Hosting using Amazon S3 and CloudFront** project demonstrates how a website can be hosted in a **highly scalable, secure, and cost-effective way using AWS services**. In this project, **Amazon S3** is used to store and host the static website files such as **HTML, CSS, JavaScript, and images**, while **Amazon CloudFront** acts as a **Content Delivery Network (CDN)** to deliver the website content to users with **low latency and high performance**.
+
+By integrating S3 with CloudFront, the website content is distributed through **multiple edge locations across the world**, which improves loading speed and provides a better user experience. Additionally, CloudFront helps in enhancing **security, caching, and reliability** while reducing the load on the origin (S3 bucket).
+
+Overall, this project shows how organizations can host static websites **without managing servers**, while benefiting from **high availability, scalability, faster content delivery, and reduced operational cost**. This architecture is widely used for **portfolio websites, landing pages, documentation sites, and small business websites**.
 
 
 
