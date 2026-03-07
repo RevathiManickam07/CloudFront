@@ -14,12 +14,15 @@ It stores cached copies of content at edge locations around the world.
 **Key Features**
 
 **1.Global Edge Locations**
+
 Content is cached in many global locations.
 
 **2.Low Latency**
+
 Users get content from the nearest location.
 
 **3.Caching**
+
 Frequently accessed files are cached.
 
 
