@@ -104,7 +104,9 @@ Images are retrieved when users view their gallery.
 *Instagram stores images in object storage systems like S3.
 
 # Practical Steps involved in this project
-**Step 1: Create S3 Bucket in Amazon S3
+**Step 1: Create S3 Bucket in Amazon S3**
+![Image Alt](https://github.com/RevathiManickam07/CloudFront/blob/75fd627a8aa037d7365ce78ca9f003861e8f232c/S3%20%20BUCKET%20CREATION.PNG)
+
 
 
 
