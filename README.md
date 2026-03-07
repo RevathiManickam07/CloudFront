@@ -25,4 +25,82 @@ Users get content from the nearest location.
 
 Frequently accessed files are cached.
 
+#Amazon S3 (Simple Storage Service)
+
+**Amazon S3** is a cloud object storage service used to store and retrieve any amount of data from anywhere on the internet.
+
+You store data in buckets, and inside buckets the data is stored as objects (files).
+
+**Examples of stored data:**
+
+1.Images
+
+2.Videos
+
+3.Documents
+
+4.Application backups
+
+5.Static website files
+
+#Why S3 is used
+
+1.Highly durable (99.999999999%)
+
+2.Unlimited storage
+
+3.Easy to access via HTTP/HTTPS
+
+4.Cost-effective storage
+
+**Key Features of S3**
+
+**Object Storage**
+
+*Stores files as objects inside buckets.
+
+**High Durability**
+
+*Data is replicated across multiple AWS facilities.
+
+**Versioning**
+
+Keeps multiple versions of a file.
+
+**Lifecycle Management**
+
+Automatically move files to cheaper storage like Glacier.
+
+**Static Website Hosting**
+
+You can host HTML, CSS, JS websites.
+
+**Security**
+
+1.Bucket policies
+
+2.IAM permissions
+
+3.Encryption
+
+**Real-Time Example**
+
+Example: Photo storage app
+
+A company builds a photo upload website.
+
+Flow:
+
+User uploads photos.
+
+Photos are stored in S3 bucket.
+
+Images are retrieved when users view their gallery.
+
+Example companies:
+
+Netflix stores thumbnails in S3
+
+Instagram stores images in object storage systems like S3.
+
 
