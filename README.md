@@ -4,9 +4,8 @@ Amazon CloudFront is a Content Delivery Network (CDN) service used to deliver co
 It stores cached copies of content at edge locations around the world.
 
 **Why CloudFront is used**
+
 Faster content delivery
-
 Reduce load on origin server
-
 Improve user experience globally
 
