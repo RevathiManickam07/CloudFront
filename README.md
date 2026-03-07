@@ -25,7 +25,7 @@ Users get content from the nearest location.
 
 Frequently accessed files are cached.
 
-#Amazon S3 (Simple Storage Service)
+# Amazon S3 (Simple Storage Service)
 
 **Amazon S3** is a cloud object storage service used to store and retrieve any amount of data from anywhere on the internet.
 
