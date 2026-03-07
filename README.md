@@ -43,7 +43,7 @@ You store data in buckets, and inside buckets the data is stored as objects (fil
 
 5.Static website files
 
-#Why S3 is used
+# Why S3 is used
 
 1.Highly durable (99.999999999%)
 
